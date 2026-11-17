@@ -1,3 +1,5 @@
+<p align="center"> $${\color{#bcccdc} Gotta \space update \space this \space sometime.. \space very \space soon! }$$
+
 # 
 
 ![](https://komarev.com/ghpvc/?username=DorkKightt&color=2a2a2a&style=for-the-badge&label=Hellaw)
