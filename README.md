@@ -1,4 +1,4 @@
-<p align="center"> $${\color{#bcccdc} Gotta \space update \space this \space sometime.. \space very \space soon! }$$
+
 
 # 
 
