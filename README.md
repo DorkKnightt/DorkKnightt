@@ -25,11 +25,10 @@
 <p align="center"> $${\color{#1196c2} Sign \space my \space Straw!}$$
 <p align="center"> ╰➤ <a href="https://dorkkightt.straw.page">strawpage</a>
 
-<p align="center"> $${\color{#1196c2} You\space can\space find \space me \space either \space at: \space safe \space server \space / \space +18 server \space / \space safe \space spanish. \space in \space UT \space or \space Comics \space areas }$$
 
 <p align="center"> $${\color{#1367a4} Sign \space my \space ata!}$$
 <p align="center"> ╰➤ <a href="https://dorkknightt.atabook.org/">ata</a>
 
-
+<p align="center"> $${\color{#1196c2} You\space can\space find \space me \space either \space at: \space safe \space server \space / \space +18 server \space / \space safe \space spanish. \space in \space UT \space or \space Comics \space areas }$$
 <p align="center">
  <img width="563" height="400" alt="682013937345766540" src="https://github.com/user-attachments/assets/3660e70e-af30-4ad9-90f2-9de11fc2344f" />
