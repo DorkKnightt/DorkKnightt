@@ -25,6 +25,7 @@
 <p align="center"> $${\color{#1196c2} Sign \space my \space Straw!}$$
 <p align="center"> ╰➤ <a href="https://dorkkightt.straw.page">strawpage</a>
 
+<p align="center"> $${\color{#1196c2} You\space can\space find \space me \space either \space at: \space safe \space server \space / \space +18 server \space / \space safe \space spanish. \space in \space UT \space or \space Comics \space areas }$$
 
 <p align="center"> $${\color{#1367a4} Sign \space my \space ata!}$$
 <p align="center"> ╰➤ <a href="https://dorkknightt.atabook.org/">ata</a>
