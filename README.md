@@ -16,6 +16,7 @@
 <p align="center"> $${\color{#1367a4} Francesco \space /Francis \space / Fran \space / Character \space cos}$$
 <p align="center">$${\color{#1196c2} I\space go \space by \space He / \space It}$$
   <p align="center"> $${\color{#1367a4} Asexual \space /Demiromantic \space / bi \space curious..}$$
+ <p align="center"> $${\color{#EE4B2B} Pls \space do \space not \space flirt \space with \space me \space even \space if \space it's \space a \space joke \space unless \space I \space allow \space it}$$
 <p align="center"> $${\color{#1367a4} 18 - 19 .\space Age \space range \space 16 - 25 \space unless \space already \space friends. \space / Eng . Esp .  \space learning \space italian}$$
 <p align="center"> $${\color{#1196c2} Diagnosed \space Social \space Anxiety \space Disorder! \space (SAD) }$$
 
